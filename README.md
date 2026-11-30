@@ -1,6 +1,6 @@
 ## Hi, I'm Felipe
 
-Data Science Co-op Diploma student at CICCC in Vancouver, looking for a co-op starting February 2027.
+Data Science Co-op Diploma student at CICCC in Vancouver.
 
 Before moving to Canada, I spent nearly 10 years at a medical supply distributor in Brazil, where I built a Power BI dashboard with the company's full invoicing data and analyzed sales and inventory data in Excel.
 
